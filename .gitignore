@@ -1,0 +1,39 @@
+# Generated PSoC Creator files and build output
+Generated_Source/
+codegentemp/
+CortexM3/
+Export/
+*.cyfit
+*.cycdx
+*.rpt
+*.svd
+*_timing.html
+*.log
+*.o
+*.obj
+*.elf
+*.hex
+*.axf
+*.map
+*.d
+
+# Per-user IDE state
+*.cywrk.*
+*.cyprj.*
+
+# Archives, duplicate submissions, and bundled tooling
+*.zip
+/FinalProject_submission_usb/
+/4.4/
+
+# Local measurements and Python environment
+*_raw_*.csv
+__pycache__/
+*.pyc
+.venv/
+
+# Local agent/account metadata
+/.agents/
+/.aws/
+/.codex/
+/.publish/
